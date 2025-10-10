@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fx 效果术语</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+  <style>
+    body::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    body::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+
+    body:hover::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    body:hover::-webkit-scrollbar-thumb {
+      background: #27272a; /* zinc-800 */
+      border-radius: 4px;
+    }
+
+    body:hover::-webkit-scrollbar-thumb:hover {
+      background: #3f3f46; /* zinc-700 */
+    }
+  </style>
+</html>
