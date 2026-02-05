@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
 import EffectsView from '@/views/EffectsView.vue'
+import ParticularView from '@/views/ParticularView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -14,6 +15,11 @@ const router = createRouter({
       path: '/effects',
       name: 'effects',
       component: EffectsView,
+    },
+    {
+      path: '/particular',
+      name: 'particular',
+      component: ParticularView,
     },
   ],
 })
