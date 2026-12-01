@@ -1,6 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
-import EffectsView from '@/views/EffectsView.vue'
 import ParticularView from '@/views/ParticularView.vue'
 
 const router = createRouter({
@@ -14,13 +13,14 @@ const router = createRouter({
     {
       path: '/effects',
       name: 'effects',
-      component: EffectsView,
+      component: () => import('@/views/EffectsView.vue'),
     },
     {
       path: '/particular',
       name: 'particular',
       component: ParticularView,
     },
+    { path: '/:pathMatch(.*)*', component: () => import('@/views/NotFoundView.vue') },
   ],
 })
 
